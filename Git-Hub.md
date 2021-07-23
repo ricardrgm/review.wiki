@@ -27,6 +27,41 @@ Changes not staged for commit:
 no changes added to commit (use "git add" and/or "git commit -a")
 si se realiza algún cambio git status
 ~~~
+* `$ git add (fichero modificado | . (todos))`
+~~~
+$ git add .
+$ git status
+On branch master
+Your branch is up to date with 'origin/master'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   index.html
+~~~
+* `$ git commit -m “motivo del update”`
+~~~
+$ git commit -m "primer cambio de pruebas"
+Author identity unknown
+*** Please tell me who you are.
+
+Run
+Omit --global to set the identity only in this repository.
+
+$ git status
+On branch master
+Your branch is up to date with 'origin/master'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   index.html
+~~~
+* `$ git push | git push origin master || git push origin new_branch`
+* `$ git checkout -b <otrarama>`: Pasar de una rama a otra   
+El comando checkout tiene la posibilidad de permitirte crear una rama nueva y moverte a ella en un único paso
+* `$ git remote -v` Para saber si tenemos conectado el git local con el remote.
+* `$ git remote add origin https://github.com/ricardrgm/Nombrel.git` Conectar GIT local a remote
+* `$ git remote rm origin` Desconectar GIT local del remote
+
 
 
 
