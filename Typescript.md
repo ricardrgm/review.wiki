@@ -1,7 +1,10 @@
 # COMANDOS BÁSICOS TYPESCRIPT
+https://code.visualstudio.com/docs/typescript/typescript-tutorial   
+
 * Paso 1: Instalar TypeScript `$ npm install -g typescript `
+   * Puede probar su instalación comprobando la versión.` $ tsc --version`
 * Paso 2: Configurar TypeScript. TypeScript utiliza un archivo llamado `tsconfig.json` para configurar las opciones del compilador para un proyecto. 
-   * Generar el tsconfig.json (boiled plate) `$ tsc --init`   
+   * Una alternativa a crear y popular manualmente el archivo `tsconfig.json` es ejecutando el siguiente comando: (boiled plate) `$ tsc --init`   
    * Podemos generar el tsconfig.json (consultar http://typescriptlang.org / playground / TS config   
    * Podemos editar y cambiar propiedades del tsc [tsconfig.json]   
    * Podemos crear el .js según las nuevas especificaciones del tsconfig.json
@@ -18,7 +21,9 @@
   "lib": ["es2015"]
 }
 ~~~
-* Podemos generar los .js con las especificaciones tsconfig.json. `$ tsc --build tsconfig.json` 
+* Paso 3: Crea un archivo TS. `helloworld.ts`
+* Paso 4: Verificar el compilador de TypeScript tsc se ha instalado correctamente, terminal y escribir `$ tsc helloworld.ts`. Ahora deberías ver el archivo JavaScript helloworld.js transpilado.
+* Paso 5: Ejecutar la compilación de TypeScript. Podemos generar los .js con las especificaciones tsconfig.json. `$ tsc --build tsconfig.json` 
 
    
  (podemos usar --watch) `$ tsc --watch file.js file.ts or tsc --outfile file.js file.ts`
