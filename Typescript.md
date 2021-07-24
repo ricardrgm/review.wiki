@@ -1,7 +1,8 @@
 # Qué es Typescript
 Esencialmente se trata de un superconjunto de Javascript, es decir, amplía Javascript con una nueva sintaxis que añade, entre otras cosas, el tipado estático opcional, genéricos, decoradores y elementos de POO como interfaces o property accessors.
 
-TypeScript compila código JavaScript que se ejecuta en cualquier navegador, host, sistema operativo o motor de JavaScript que admita ECMAScript 3 (o más reciente).
+TypeScript compila código JavaScript que se ejecuta en cualquier navegador, host, sistema operativo o motor de JavaScript que admita ECMAScript 3 (o más reciente).   
+https://softwarecrafters.io/typescript/typescript-tutorial-javascript-introduccion
 
 # Comandos Básicos Typescript
 https://code.visualstudio.com/docs/typescript/typescript-tutorial   
@@ -27,13 +28,15 @@ https://code.visualstudio.com/docs/typescript/typescript-tutorial
 }
 ~~~
 * Paso 3: Crea un archivo TS. `helloworld.ts`
-* Paso 4: Verificar el compilador de TypeScript tsc se ha instalado correctamente, terminal y escribir `$ tsc helloworld.ts`. Ahora deberías ver el archivo JavaScript helloworld.js transpilado.
+* Paso 4: Verificar el compilador de TypeScript tsc se ha instalado correctamente, terminal y escribir `$ tsc helloworld.ts`. Ahora deberías ver el archivo JavaScript helloworld.js transpilado.   
+Podemos compilar varios archivos: `$ tsc hello1.ts hello2.ts hello3.ts`   
+También podemos compilar todos los archivos TypeScript en un solo archivo JavaScript. `$ tsc *.ts --out helloworld.js`
+
 * Paso 5: Ejecutar la compilación de TypeScript. Podemos generar los .js con las especificaciones tsconfig.json. `$ tsc --build tsconfig.json`   
 En este momento, el archivo **js** se generará automáticamente en el directorio **src**   
 (se puede ejecutar desde menú tarea-ejecutar tarea, haga clic en `tsc: build-tsconfig.json`)
 
-   
- (podemos usar --watch) `$ tsc --watch file.js file.ts or tsc --outfile file.js file.ts`
+Si queremos evitar tener que compilar el archivo typescript cada vez que hagamos una modificación del mismo, podemos utilizar la opción --`watch`: `$ tsc *.ts --out helloworld.js --watch` o `$ tsc --watch file.js file.ts` o `$ tsc --outfile file.js file.ts`
 ~~~
 (typescript trabaja con módulos (export / import)).
 
