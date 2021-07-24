@@ -9,11 +9,12 @@ https://code.visualstudio.com/docs/typescript/typescript-tutorial
 
 * Paso 1: Instalar TypeScript `$ npm install -g typescript `
    * Puede probar su instalación comprobando la versión.` $ tsc --version`
-* Paso 2: Configurar TypeScript. TypeScript utiliza un archivo llamado `tsconfig.json` para configurar las opciones del compilador para un proyecto. 
+* Paso 2: Configurar TypeScript. TypeScript utiliza un archivo llamado `tsconfig.json` para configurar las opciones del compilador para un proyecto. IMPORTANTE!! indicar la versión de javascript `"target": "es2015"`
    * Una alternativa a crear y popular manualmente el archivo `tsconfig.json` es ejecutando el siguiente comando: (boiled plate) `$ tsc --init`   
    * Podemos generar el tsconfig.json (consultar http://typescriptlang.org / playground / TS config   
    * Podemos editar y cambiar propiedades del tsc [tsconfig.json]   
    * Podemos crear el .js según las nuevas especificaciones del tsconfig.json
+   * En la documentación oficial tenemos una lista con todas las [opciones que admite el compilador](https://www.typescriptlang.org/docs/handbook/compiler-options.html).
 ~~~
 {
   "compilerOptions": {
@@ -37,6 +38,11 @@ En este momento, el archivo **js** se generará automáticamente en el directori
 (se puede ejecutar desde menú tarea-ejecutar tarea, haga clic en `tsc: build-tsconfig.json`)
 
 Si queremos evitar tener que compilar el archivo typescript cada vez que hagamos una modificación del mismo, podemos utilizar la opción --`watch`: `$ tsc *.ts --out helloworld.js --watch` o `$ tsc --watch file.js file.ts` o `$ tsc --outfile file.js file.ts`
+
+# TypeScript extiende la sintaxis de JavaScript
+TypeScript añade conceptos como clases, módulos, interfaces, genéricos y (opcionalmente) tipeo estático a JavaScript
+[TypeScript Language Specification](https://github.com/Microsoft/TypeScript/blob/730f18955dc17068be33691f0fb0e0285ebbf9f5/doc/spec.md)
+ 
 ~~~
 (typescript trabaja con módulos (export / import)).
 
