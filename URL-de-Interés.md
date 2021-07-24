@@ -29,7 +29,9 @@ https://developer.mozilla.org/es/docs/Web/CSS/Media_Queries/Using_media_queries
 ### HTML Iconos:
 https://fontawesome.com/
 ### CDN: 
-https://cdnjs.com/libraries/font-awesome
+icon Awesome: https://cdnjs.com/libraries/font-awesome
+
+jquery libraries: https://cdnjs.com/libraries/jquery
 ### EDITOR JAVASCRIPT - : IDE online Replit 
 https://replit.com/
 ### JAVASCRIPT katas: 
