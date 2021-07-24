@@ -23,7 +23,9 @@ https://code.visualstudio.com/docs/typescript/typescript-tutorial
 ~~~
 * Paso 3: Crea un archivo TS. `helloworld.ts`
 * Paso 4: Verificar el compilador de TypeScript tsc se ha instalado correctamente, terminal y escribir `$ tsc helloworld.ts`. Ahora deberías ver el archivo JavaScript helloworld.js transpilado.
-* Paso 5: Ejecutar la compilación de TypeScript. Podemos generar los .js con las especificaciones tsconfig.json. `$ tsc --build tsconfig.json` 
+* Paso 5: Ejecutar la compilación de TypeScript. Podemos generar los .js con las especificaciones tsconfig.json. `$ tsc --build tsconfig.json`   
+En este momento, el archivo **js** se generará automáticamente en el directorio **src**   
+(se puede ejecutar desde menú tarea-ejecutar tarea, haga clic en `tsc: build-tsconfig.json`)
 
    
  (podemos usar --watch) `$ tsc --watch file.js file.ts or tsc --outfile file.js file.ts`
