@@ -1,4 +1,9 @@
-# COMANDOS BÁSICOS TYPESCRIPT
+# Qué es Typescript
+Esencialmente se trata de un superconjunto de Javascript, es decir, amplía Javascript con una nueva sintaxis que añade, entre otras cosas, el tipado estático opcional, genéricos, decoradores y elementos de POO como interfaces o property accessors.
+
+TypeScript compila código JavaScript que se ejecuta en cualquier navegador, host, sistema operativo o motor de JavaScript que admita ECMAScript 3 (o más reciente).
+
+# Comandos Básicos Typescript
 https://code.visualstudio.com/docs/typescript/typescript-tutorial   
 
 * Paso 1: Instalar TypeScript `$ npm install -g typescript `
