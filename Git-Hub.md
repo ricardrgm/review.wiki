@@ -62,6 +62,14 @@ El comando checkout tiene la posibilidad de permitirte crear una rama nueva y mo
 * `$ git remote add origin https://github.com/ricardrgm/Nombrel.git` Conectar GIT local a remote
 * `$ git remote rm origin` Desconectar GIT local del remote
 
+# Conectar un directorio (project) local a GitHub.
+1. `$ echo "# smooth-scroll" >> README.md`
+1. `$ git init`
+1. `$ git add .`
+1. `$ git commit -m "first commit"`
+1. `$ git branch -M main`
+1. `$ git remote add origin https://github.com/ricardrgm/smooth-scroll.git`
+1. `$ git push -u origin main`
 
 
 
