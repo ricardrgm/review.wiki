@@ -61,6 +61,8 @@ El comando checkout tiene la posibilidad de permitirte crear una rama nueva y mo
 * `$ git remote -v` Para saber si tenemos conectado el git local con el remote.
 * `$ git remote add origin https://github.com/ricardrgm/Nombrel.git` Conectar GIT local a remote
 * `$ git remote rm origin` Desconectar GIT local del remote
+* `$ git repo create https//github.com/[repositorio]/[proyecto]` Crear un repositorio Git desde linea de comandos
+
 
 # Conectar un directorio (project) local a GitHub.
 1. `$ echo "# smooth-scroll" >> README.md`
